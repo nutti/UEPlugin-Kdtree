@@ -2,7 +2,14 @@
 
 # Change Log
 
-## [Unreleased](https://github.com/nutti/UE4-Kdtree/compare/v1.7.0...master)
+## [Unreleased](https://github.com/nutti/UE4-Kdtree/compare/v1.8.0...master)
+
+<!-- markdownlint-disable-next-line MD013 -->
+## [Version 1.8.0](https://github.com/nutti/UE4-Kdtree/compare/v1.7.0...v1.8.0) - 2026.12.31
+
+### Updated Features
+
+* Support on Unreal Engine 5.9
 
 <!-- markdownlint-disable-next-line MD013 -->
 ## [Version 1.7.0](https://github.com/nutti/UE4-Kdtree/compare/v1.6.0...v1.7.0) - 2026.7.6
